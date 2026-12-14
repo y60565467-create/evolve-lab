@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pixel Brew — Corner Café</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Pixel Brew สามมิติ"></canvas>
+<canvas id="reference" hidden aria-label="ผังพิกเซล 2.5D"></canvas>
+<header>
+  <div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 16h19v6a9.5 9.5 0 0 1-19 0Zm19 1h2a4 4 0 1 1-2 7M8 33h23M15 12c-4-4 4-4 0-8m7 8c-4-4 4-4 0-8"/></svg><div>Pixel Brew<small>C O R N E R　C A F É</small></div></div>
+  <nav class="bar" aria-label="มุมมอง">
+    <button data-mode="ref">2.5D</button>
+    <button data-mode="orbit" aria-pressed="true">3D</button>
+    <button data-mode="walk">เดิน POV</button>
+  </nav>
+  <div class="tools bar">
+    <button id="light" title="สลับกลางวันและกลางคืน" aria-label="สลับกลางวันและกลางคืน"><svg viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
+    <button id="home" title="จัดกล้องใหม่" aria-label="จัดกล้องใหม่"><svg viewBox="0 0 24 24"><path d="M3 10V4h6m6 0h6v6m0 4v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="3"/></svg></button>
+  </div>
+</header>
+<div id="inspect" hidden><div><strong id="name"></strong><div id="detail"></div></div><button id="close" aria-label="ปิด">×</button></div>
+<div id="move" hidden><button data-key="KeyW">↑</button><button data-key="KeyA">←</button><button data-key="KeyS">↓</button><button data-key="KeyD">→</button></div>
+<footer>
+  <button id="seat" hidden></button>
+  <div class="bar" id="levels" role="group" aria-label="เลือกชั้น"></div>
+  <div id="hint"></div>
+</footer>
+<div id="message" role="status">กำลังเปิด Pixel Brew…</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

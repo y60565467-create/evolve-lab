@@ -1,0 +1,2626 @@
+{
+  "schemaVersion": "1.1",
+  "id": "pixel-brew",
+  "name": "Pixel Brew Café",
+  "nameTh": "พิกเซล บรูว์ คาเฟ่",
+  "category": "commercial_cafe",
+  "siteId": "evolve-town-corner-01",
+  "campusZone": "main_street_cafe",
+  "compatible3D": {
+    "coordinateSystem": "right-handed-y-up",
+    "scaleMetersPerUnit": 1,
+    "shareOccupancyLockId": true,
+    "supportedModes": [
+      "2.5d-modular",
+      "3d-world",
+      "pov"
+    ]
+  },
+  "scaleStandard": {
+    "tileW": 128,
+    "tileH": 64,
+    "ppmY": 64,
+    "thanwaHeightM": 1.75
+  },
+  "block": {
+    "widthM": 14,
+    "lengthM": 12
+  },
+  "buildingBounds": {
+    "x": 2,
+    "z": 2,
+    "widthM": 8,
+    "lengthM": 6,
+    "floors": 3,
+    "floorNames": [
+      "คาเฟ่และครัว",
+      "โซนทำงานร่วมกัน",
+      "ห้องทำงานส่วนตัว ธีรเดช ยอดศึกษา"
+    ],
+    "floorHeightM": 3
+  },
+  "defaultTheme": "modern",
+  "foundation": {
+    "elevationY": 0,
+    "tiles": [
+      {
+        "x0": 0,
+        "z0": 0,
+        "x1": 14,
+        "z1": 12,
+        "tile": "terrain/grass_hd"
+      },
+      {
+        "x0": 0,
+        "z0": 10,
+        "x1": 14,
+        "z1": 12,
+        "tile": "terrain/road_asphalt"
+      },
+      {
+        "x0": 12,
+        "z0": 0,
+        "x1": 14,
+        "z1": 12,
+        "tile": "terrain/road_asphalt"
+      },
+      {
+        "x0": 4,
+        "z0": 10,
+        "x1": 7,
+        "z1": 12,
+        "tile": "terrain/road_crosswalk"
+      },
+      {
+        "x0": 12,
+        "z0": 5,
+        "x1": 14,
+        "z1": 8,
+        "tile": "terrain/road_crosswalk"
+      },
+      {
+        "x0": 1,
+        "z0": 8,
+        "x1": 12,
+        "z1": 10,
+        "tile": "terrain/sidewalk_stone"
+      },
+      {
+        "x0": 10,
+        "z0": 1,
+        "x1": 12,
+        "z1": 10,
+        "tile": "terrain/sidewalk_stone"
+      },
+      {
+        "x0": 2,
+        "z0": 8,
+        "x1": 9,
+        "z1": 10,
+        "tile": "terrain/patio_stone"
+      },
+      {
+        "x0": 8,
+        "z0": 9,
+        "x1": 9,
+        "z1": 10,
+        "tile": "terrain/sidewalk_tactile"
+      },
+      {
+        "x0": 11,
+        "z0": 6,
+        "x1": 12,
+        "z1": 7,
+        "tile": "terrain/sidewalk_tactile"
+      }
+    ]
+  },
+  "floor_1": {
+    "floor": 1,
+    "elevationY": 0,
+    "heightM": 3,
+    "tiles": [
+      {
+        "x0": 2,
+        "z0": 2,
+        "x1": 10,
+        "z1": 8,
+        "tile": "theme:interiorFloorTile"
+      },
+      {
+        "x0": 2,
+        "z0": 2,
+        "x1": 10,
+        "z1": 4,
+        "tile": "theme:kitchenFloorTile"
+      },
+      {
+        "x0": 2,
+        "z0": 4,
+        "x1": 4,
+        "z1": 6,
+        "tile": "theme:kitchenFloorTile"
+      }
+    ],
+    "walls": {
+      "back": [
+        {
+          "x": 2,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 4,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 5,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 6,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 7,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 8,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 9,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 3,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 4,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 5,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 2,
+          "z": 6,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ],
+      "front": [
+        {
+          "x": 2,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 4,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 5,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 6,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 7,
+          "z": 8,
+          "side": "se",
+          "variant": "door",
+          "doorId": "patio_door",
+          "hasTransom": true
+        },
+        {
+          "x": 8,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 9,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 3,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 4,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 5,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 6,
+          "side": "sw",
+          "variant": "door",
+          "doorId": "main_entrance",
+          "hasTransom": true
+        },
+        {
+          "x": 10,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "main_entrance",
+        "x": 10,
+        "z": 6,
+        "side": "sw",
+        "floor": 1,
+        "outsidePos": {
+          "x": 10.65,
+          "y": 0,
+          "z": 6.5
+        },
+        "insidePos": {
+          "x": 9.35,
+          "y": 0,
+          "z": 6.5
+        },
+        "isOpen": false
+      },
+      {
+        "id": "patio_door",
+        "x": 7,
+        "z": 8,
+        "side": "se",
+        "floor": 1,
+        "outsidePos": {
+          "x": 7.5,
+          "y": 0,
+          "z": 8.65
+        },
+        "insidePos": {
+          "x": 7.5,
+          "y": 0,
+          "z": 7.35
+        },
+        "isOpen": false
+      }
+    ],
+    "exteriorAttachments": [
+      {
+        "id": "awning_patio_1",
+        "type": "awning_se",
+        "x": 3,
+        "y": 2.45,
+        "z": 8,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "awning_patio_2",
+        "type": "awning_se",
+        "x": 5,
+        "y": 2.45,
+        "z": 8,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "awning_entrance",
+        "type": "awning",
+        "x": 10,
+        "y": 2.45,
+        "z": 5,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "cafe_sign",
+        "type": "sign",
+        "x": 10,
+        "y": 2.55,
+        "z": 7.6,
+        "cutawayGroup": "front",
+        "emissive": true
+      },
+      {
+        "id": "wall_ac_1",
+        "type": "ac_unit",
+        "x": 1.65,
+        "y": 1.5,
+        "z": 3.4,
+        "cutawayGroup": "back"
+      }
+    ],
+    "stairs": {
+      "id": "main_stairs",
+      "sprite": "interior/staircase",
+      "position": {
+        "x": 3.1,
+        "y": 0,
+        "z": 6.4
+      },
+      "fromFloor": 1,
+      "toFloor": 2,
+      "bottomEntry": {
+        "x": 3.8,
+        "y": 0,
+        "z": 6.8
+      },
+      "topExit": {
+        "x": 3.8,
+        "y": 3,
+        "z": 3.27
+      },
+      "widthM": 0.96,
+      "steps": 18
+    },
+    "lighting": [
+      {
+        "id": "f1_window_glow_1",
+        "type": "lighting/window_glow",
+        "x": 4.5,
+        "y": 1.2,
+        "z": 7.6
+      },
+      {
+        "id": "f1_window_glow_2",
+        "type": "lighting/window_glow",
+        "x": 8,
+        "y": 1.2,
+        "z": 7.6
+      },
+      {
+        "id": "f1_window_glow_3",
+        "type": "lighting/window_glow",
+        "x": 9.6,
+        "y": 1.2,
+        "z": 4.5
+      },
+      {
+        "id": "f1_entrance_pool",
+        "type": "lighting/warm_pool",
+        "x": 10.7,
+        "y": 0,
+        "z": 6.5
+      },
+      {
+        "id": "f1_lamp_pool_1",
+        "type": "lighting/warm_pool",
+        "x": 11.2,
+        "y": 0,
+        "z": 8.8
+      },
+      {
+        "id": "f1_lamp_pool_2",
+        "type": "lighting/warm_pool",
+        "x": 2.4,
+        "y": 0,
+        "z": 9.4
+      },
+      {
+        "id": "f1_cyber_neon_1",
+        "type": "lighting/neon_pool",
+        "x": 6,
+        "y": 0,
+        "z": 10.8,
+        "cyberpunkOnly": true
+      },
+      {
+        "id": "f1_cyber_neon_2",
+        "type": "lighting/neon_pool",
+        "x": 12.6,
+        "y": 0,
+        "z": 6.5,
+        "cyberpunkOnly": true
+      }
+    ]
+  },
+  "floor_2": {
+    "floor": 2,
+    "elevationY": 3,
+    "heightM": 3,
+    "tiles": [
+      {
+        "x0": 2,
+        "z0": 2,
+        "x1": 10,
+        "z1": 8,
+        "tile": "theme:interiorFloorTile"
+      }
+    ],
+    "walls": {
+      "back": [
+        {
+          "x": 2,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 4,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 5,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 6,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 7,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 8,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 9,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 3,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 2,
+          "z": 4,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 5,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 2,
+          "z": 6,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ],
+      "front": [
+        {
+          "x": 2,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 8,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 4,
+          "z": 8,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 5,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 6,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 7,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 8,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 9,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 3,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 10,
+          "z": 4,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 5,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 6,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ]
+    },
+    "exteriorAttachments": [
+      {
+        "id": "f2_rail_se_1",
+        "type": "balcony_rail",
+        "x": 5,
+        "y": 3,
+        "z": 8.05,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_se_2",
+        "type": "balcony_rail",
+        "x": 6,
+        "y": 3,
+        "z": 8.05,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_se_3",
+        "type": "balcony_rail",
+        "x": 7,
+        "y": 3,
+        "z": 8.05,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_se_4",
+        "type": "balcony_rail",
+        "x": 8,
+        "y": 3,
+        "z": 8.05,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_sw_1",
+        "type": "balcony_rail_sw",
+        "x": 10.05,
+        "y": 3,
+        "z": 4,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_sw_2",
+        "type": "balcony_rail_sw",
+        "x": 10.05,
+        "y": 3,
+        "z": 5,
+        "cutawayGroup": "front"
+      },
+      {
+        "id": "f2_rail_sw_3",
+        "type": "balcony_rail_sw",
+        "x": 10.05,
+        "y": 3,
+        "z": 6,
+        "cutawayGroup": "front"
+      }
+    ],
+    "lighting": [
+      {
+        "id": "f2_window_glow_1",
+        "type": "lighting/window_glow",
+        "x": 4.2,
+        "y": 4.2,
+        "z": 7.5
+      },
+      {
+        "id": "f2_window_glow_2",
+        "type": "lighting/window_glow",
+        "x": 7.5,
+        "y": 4.2,
+        "z": 7.5
+      },
+      {
+        "id": "f2_window_glow_3",
+        "type": "lighting/window_glow",
+        "x": 9.4,
+        "y": 4.2,
+        "z": 5
+      }
+    ],
+    "stairs": {
+      "id": "upper_stairs",
+      "sprite": "interior/staircase",
+      "position": {
+        "x": 3.1,
+        "y": 3,
+        "z": 6.4
+      },
+      "fromFloor": 2,
+      "toFloor": 3,
+      "bottomEntry": {
+        "x": 3.8,
+        "y": 3,
+        "z": 6.8
+      },
+      "topExit": {
+        "x": 3.8,
+        "y": 6,
+        "z": 3.27
+      },
+      "widthM": 0.96,
+      "steps": 18
+    }
+  },
+  "floor_3": {
+    "floor": 3,
+    "elevationY": 6,
+    "heightM": 3,
+    "tiles": [
+      {
+        "x0": 2,
+        "z0": 2,
+        "x1": 10,
+        "z1": 8,
+        "tile": "theme:interiorFloorTile"
+      }
+    ],
+    "walls": {
+      "back": [
+        {
+          "x": 2,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 4,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 5,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 6,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 7,
+          "z": 2,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 8,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 9,
+          "z": 2,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 3,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 2,
+          "z": 4,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 5,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 2,
+          "z": 6,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 2,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ],
+      "front": [
+        {
+          "x": 2,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 3,
+          "z": 8,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 4,
+          "z": 8,
+          "side": "se",
+          "variant": "window"
+        },
+        {
+          "x": 5,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 6,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 7,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 8,
+          "z": 8,
+          "side": "se",
+          "variant": "glass"
+        },
+        {
+          "x": 9,
+          "z": 8,
+          "side": "se",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 2,
+          "side": "sw",
+          "variant": "solid"
+        },
+        {
+          "x": 10,
+          "z": 3,
+          "side": "sw",
+          "variant": "window"
+        },
+        {
+          "x": 10,
+          "z": 4,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 5,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 6,
+          "side": "sw",
+          "variant": "glass"
+        },
+        {
+          "x": 10,
+          "z": 7,
+          "side": "sw",
+          "variant": "solid"
+        }
+      ]
+    },
+    "exteriorAttachments": [],
+    "lighting": [
+      {
+        "id": "f3_window_glow_1",
+        "type": "lighting/window_glow",
+        "x": 4.2,
+        "y": 7.2,
+        "z": 7.5
+      },
+      {
+        "id": "f3_window_glow_2",
+        "type": "lighting/window_glow",
+        "x": 7.5,
+        "y": 7.2,
+        "z": 7.5
+      },
+      {
+        "id": "f3_window_glow_3",
+        "type": "lighting/window_glow",
+        "x": 9.4,
+        "y": 7.2,
+        "z": 5
+      }
+    ],
+    "name": "Thanwa Private Study",
+    "nameTh": "ห้องทำงานส่วนตัว ธีรเดช ยอดศึกษา",
+    "stairs": {
+      "id": "roof_stairs",
+      "sprite": "interior/staircase",
+      "position": {
+        "x": 3.1,
+        "y": 6,
+        "z": 6.4
+      },
+      "fromFloor": 3,
+      "toFloor": 4,
+      "bottomEntry": {
+        "x": 3.8,
+        "y": 6,
+        "z": 6.8
+      },
+      "topExit": {
+        "x": 3.8,
+        "y": 9,
+        "z": 3.27
+      },
+      "widthM": 0.96,
+      "steps": 18
+    }
+  },
+  "roof": {
+    "elevationY": 9,
+    "origin": {
+      "x": 2,
+      "y": 9,
+      "z": 2
+    },
+    "spriteByTheme": true,
+    "sprite": "cafe/{theme}/roof",
+    "toggleable": true,
+    "defaultOpen": false,
+    "terrace": [
+      {
+        "id": "roof_sunroom",
+        "catalogId": "canopy",
+        "position": {
+          "x": 3.8,
+          "y": 9,
+          "z": 4.85
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 1.65,
+          "l": 4.6,
+          "h": 2.35
+        }
+      },
+      {
+        "id": "roof_hvac_1",
+        "catalogId": "ac_unit",
+        "position": {
+          "x": 7.45,
+          "y": 9,
+          "z": 3.05
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 1.2,
+          "l": 0.86,
+          "h": 0.81
+        }
+      },
+      {
+        "id": "roof_hvac_2",
+        "catalogId": "ac_unit",
+        "position": {
+          "x": 8.9,
+          "y": 9,
+          "z": 3.05
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 1.2,
+          "l": 0.86,
+          "h": 0.81
+        }
+      },
+      {
+        "id": "roof_seat",
+        "catalogId": "sofa",
+        "position": {
+          "x": 6.9,
+          "y": 9,
+          "z": 5.25
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 1.92,
+          "l": 0.76,
+          "h": 0.86
+        },
+        "seatHeight": 0.45,
+        "actions": [
+          "sit"
+        ]
+      },
+      {
+        "id": "roof_coffee",
+        "catalogId": "low_table",
+        "position": {
+          "x": 6.9,
+          "y": 9,
+          "z": 6.45
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 1,
+          "l": 0.56,
+          "h": 0.39
+        }
+      },
+      {
+        "id": "roof_west",
+        "catalogId": "planter_box",
+        "position": {
+          "x": 2.62,
+          "y": 9,
+          "z": 7.36
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 0.7,
+          "l": 0.7,
+          "h": 0.78
+        }
+      },
+      {
+        "id": "roof_east",
+        "catalogId": "planter_box",
+        "position": {
+          "x": 9.36,
+          "y": 9,
+          "z": 7.36
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 0.7,
+          "l": 0.7,
+          "h": 0.78
+        }
+      },
+      {
+        "id": "roof_plant",
+        "catalogId": "planter_box",
+        "position": {
+          "x": 5.44,
+          "y": 9,
+          "z": 3
+        },
+        "floor": 4,
+        "rotation": 0,
+        "dimensionsM": {
+          "w": 0.7,
+          "l": 0.7,
+          "h": 0.78
+        }
+      }
+    ]
+  },
+  "activityZones": [
+    {
+      "id": "entrance",
+      "name": "Main Entrance",
+      "nameTh": "ทางเข้าหลัก",
+      "floor": 1,
+      "bounds": {
+        "x0": 9.2,
+        "z0": 5.8,
+        "x1": 11.2,
+        "z1": 7.2
+      },
+      "anchor": {
+        "x": 10.6,
+        "y": 0,
+        "z": 6.5
+      }
+    },
+    {
+      "id": "exit",
+      "name": "Street Exit",
+      "nameTh": "ทางออกถนน",
+      "floor": 1,
+      "bounds": {
+        "x0": 10.5,
+        "z0": 7.2,
+        "x1": 11.9,
+        "z1": 9.2
+      },
+      "anchor": {
+        "x": 11.2,
+        "y": 0,
+        "z": 8
+      }
+    },
+    {
+      "id": "cashier",
+      "name": "Cashier & Ordering",
+      "nameTh": "จุดแคชเชียร์รับออเดอร์",
+      "floor": 1,
+      "bounds": {
+        "x0": 7.2,
+        "z0": 3.6,
+        "x1": 9.2,
+        "z1": 5.4
+      },
+      "anchor": {
+        "x": 8,
+        "y": 0,
+        "z": 4.8
+      }
+    },
+    {
+      "id": "coffee_machine",
+      "name": "Espresso & Barista Station",
+      "nameTh": "สเตชันชงกาแฟ",
+      "floor": 1,
+      "bounds": {
+        "x0": 5.2,
+        "z0": 2.3,
+        "x1": 7.8,
+        "z1": 4
+      },
+      "anchor": {
+        "x": 6.3,
+        "y": 0,
+        "z": 2.9
+      }
+    },
+    {
+      "id": "kitchen",
+      "name": "Bakery & Prep Kitchen",
+      "nameTh": "ครัวเบเกอรี่และเตรียมวัตถุดิบ",
+      "floor": 1,
+      "bounds": {
+        "x0": 3.8,
+        "z0": 2.2,
+        "x1": 5.4,
+        "z1": 4
+      },
+      "anchor": {
+        "x": 4.6,
+        "y": 0,
+        "z": 3.1
+      }
+    },
+    {
+      "id": "storage",
+      "name": "Back Storage",
+      "nameTh": "ห้องเก็บสต็อก",
+      "floor": 1,
+      "bounds": {
+        "x0": 2.2,
+        "z0": 2.2,
+        "x1": 3.8,
+        "z1": 3.9
+      },
+      "anchor": {
+        "x": 3,
+        "y": 0,
+        "z": 3
+      }
+    },
+    {
+      "id": "window_seat",
+      "name": "Indoor Window Seating",
+      "nameTh": "ที่นั่งริมกระจกชั้น 1",
+      "floor": 1,
+      "bounds": {
+        "x0": 4.4,
+        "z0": 5.4,
+        "x1": 8.8,
+        "z1": 7.8
+      },
+      "anchor": {
+        "x": 6,
+        "y": 0,
+        "z": 6.5
+      }
+    },
+    {
+      "id": "work_table",
+      "name": "Upstairs Coworking Desks",
+      "nameTh": "โซนโต๊ะทำงานชั้น 2",
+      "floor": 2,
+      "bounds": {
+        "x0": 4.2,
+        "z0": 4.6,
+        "x1": 8.6,
+        "z1": 7.6
+      },
+      "anchor": {
+        "x": 5.8,
+        "y": 3,
+        "z": 6.2
+      }
+    },
+    {
+      "id": "patio",
+      "name": "Outdoor Street Patio",
+      "nameTh": "โซนที่นั่งหน้าร้านกลางแจ้ง",
+      "floor": 1,
+      "bounds": {
+        "x0": 2.4,
+        "z0": 8.2,
+        "x1": 8.6,
+        "z1": 9.8
+      },
+      "anchor": {
+        "x": 4.8,
+        "y": 0,
+        "z": 9
+      }
+    },
+    {
+      "id": "manager_desk",
+      "name": "Store Manager Desk",
+      "nameTh": "มุมผู้จัดการร้านชั้น 2",
+      "floor": 2,
+      "bounds": {
+        "x0": 7.2,
+        "z0": 2.4,
+        "x1": 9.6,
+        "z1": 4.6
+      },
+      "anchor": {
+        "x": 8.4,
+        "y": 3,
+        "z": 3.5
+      }
+    },
+    {
+      "id": "restroom",
+      "name": "Restroom",
+      "nameTh": "ห้องน้ำลูกค้า",
+      "floor": 1,
+      "bounds": {
+        "x0": 2.2,
+        "z0": 4,
+        "x1": 3.8,
+        "z1": 5.6
+      },
+      "anchor": {
+        "x": 3,
+        "y": 0,
+        "z": 4.8
+      }
+    },
+    {
+      "id": "thanwa_study",
+      "name": "Thanwa Yodsuksa Private Study",
+      "nameTh": "ห้องทำงานส่วนตัว ธีรเดช ยอดศึกษา",
+      "floor": 3,
+      "bounds": {
+        "x0": 3.8,
+        "z0": 3,
+        "x1": 8.8,
+        "z1": 7.5
+      },
+      "anchor": {
+        "x": 6,
+        "y": 6,
+        "z": 5.5
+      }
+    }
+  ],
+  "jobRoles": [
+    {
+      "id": "Store Manager",
+      "name": "Store Manager",
+      "nameTh": "ผู้จัดการร้าน",
+      "zones": [
+        "manager_desk",
+        "cashier",
+        "storage"
+      ],
+      "defaultActions": [
+        "manage",
+        "inspect_inventory",
+        "greet"
+      ],
+      "npcCharacter": "ren"
+    },
+    {
+      "id": "Barista",
+      "name": "Barista",
+      "nameTh": "บาริสต้า",
+      "zones": [
+        "coffee_machine",
+        "cashier"
+      ],
+      "defaultActions": [
+        "brew_coffee",
+        "steam_milk",
+        "serve_coffee"
+      ],
+      "npcCharacter": "barista"
+    },
+    {
+      "id": "Cashier",
+      "name": "Cashier",
+      "nameTh": "แคชเชียร์",
+      "zones": [
+        "cashier",
+        "entrance"
+      ],
+      "defaultActions": [
+        "take_order",
+        "checkout"
+      ],
+      "npcCharacter": "mintra"
+    },
+    {
+      "id": "Waiter",
+      "name": "Waiter",
+      "nameTh": "พนักงานเสิร์ฟ",
+      "zones": [
+        "window_seat",
+        "patio",
+        "coffee_machine"
+      ],
+      "defaultActions": [
+        "serve_coffee",
+        "clear_table"
+      ],
+      "npcCharacter": "kiran"
+    },
+    {
+      "id": "Baker",
+      "name": "Baker",
+      "nameTh": "เชฟเบเกอรี่",
+      "zones": [
+        "kitchen",
+        "storage"
+      ],
+      "defaultActions": [
+        "restock_pastry",
+        "prep_bakery"
+      ],
+      "npcCharacter": "barista"
+    },
+    {
+      "id": "Cleaner",
+      "name": "Cleaner",
+      "nameTh": "พนักงานทำความสะอาด",
+      "zones": [
+        "restroom",
+        "patio",
+        "window_seat"
+      ],
+      "defaultActions": [
+        "empty_bin",
+        "wipe_table"
+      ],
+      "npcCharacter": "kiran"
+    },
+    {
+      "id": "Customer",
+      "name": "Customer",
+      "nameTh": "ลูกค้า",
+      "zones": [
+        "entrance",
+        "cashier",
+        "window_seat",
+        "patio",
+        "exit"
+      ],
+      "defaultActions": [
+        "order_coffee",
+        "sit",
+        "drink_coffee",
+        "chat"
+      ],
+      "npcCharacter": "mintra"
+    },
+    {
+      "id": "AI Worker",
+      "name": "AI Worker",
+      "nameTh": "ผู้ทำงาน AI / ฟรีแลนซ์",
+      "zones": [
+        "entrance",
+        "cashier",
+        "work_table",
+        "window_seat",
+        "patio",
+        "thanwa_study"
+      ],
+      "defaultActions": [
+        "order_coffee",
+        "sit",
+        "work_laptop",
+        "read"
+      ],
+      "npcCharacter": "thanwa"
+    }
+  ],
+  "characters": [
+    {
+      "id": "thanwa",
+      "name": "Thanwa",
+      "nameTh": "ธันวา",
+      "role": "AI Worker",
+      "isPrimary": true,
+      "spawn": {
+        "x": 9.8,
+        "y": 0,
+        "z": 8.9
+      },
+      "floor": 1,
+      "facing": "SW"
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "nameTh": "บาริสต้า",
+      "role": "Barista",
+      "isPrimary": false,
+      "spawn": {
+        "x": 6.4,
+        "y": 0,
+        "z": 2.9
+      },
+      "floor": 1,
+      "facing": "SW"
+    },
+    {
+      "id": "mintra",
+      "name": "Mintra",
+      "nameTh": "มินตรา",
+      "role": "Customer",
+      "isPrimary": false,
+      "spawn": {
+        "x": 8,
+        "y": 0,
+        "z": 4.9
+      },
+      "floor": 1,
+      "facing": "NW"
+    },
+    {
+      "id": "kiran",
+      "name": "Kiran",
+      "nameTh": "คิรัน",
+      "role": "Waiter",
+      "isPrimary": false,
+      "spawn": {
+        "x": 6.2,
+        "y": 0,
+        "z": 6
+      },
+      "floor": 1,
+      "facing": "SE"
+    },
+    {
+      "id": "ren",
+      "name": "Ren",
+      "nameTh": "เร็น",
+      "role": "Store Manager",
+      "isPrimary": false,
+      "spawn": {
+        "x": 8,
+        "y": 3,
+        "z": 3.8
+      },
+      "floor": 2,
+      "facing": "SW"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "patio_table_1",
+      "catalogId": "cafe_table",
+      "position": {
+        "x": 4.2,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "place_drink",
+        "chat"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.85
+      },
+      "occupiedBy": null,
+      "capacity": 2
+    },
+    {
+      "id": "patio_chair_1",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 3.45,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 0,
+      "facingDir": "SE",
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee",
+        "work_laptop"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": -0.55,
+        "y": 0,
+        "z": 0.35
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "patio_chair_2",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 4.95,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 180,
+      "facingDir": "NW",
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee",
+        "read"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0.55,
+        "y": 0,
+        "z": 0.35
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "patio_table_2",
+      "catalogId": "cafe_table",
+      "position": {
+        "x": 6.4,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "place_drink",
+        "chat"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.85
+      },
+      "occupiedBy": null,
+      "capacity": 2
+    },
+    {
+      "id": "patio_chair_3",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 5.65,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 0,
+      "facingDir": "SE",
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": -0.45,
+        "y": 0,
+        "z": 0.45
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "patio_chair_4",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 7.15,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 180,
+      "facingDir": "NW",
+      "floor": 1,
+      "zone": "patio",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0.55,
+        "y": 0,
+        "z": 0.35
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "barista_counter_1",
+      "catalogId": "barista_counter",
+      "position": {
+        "x": 6.5,
+        "y": 0,
+        "z": 3.7
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "cashier",
+      "interactive": true,
+      "actions": [
+        "order_coffee",
+        "serve_coffee",
+        "pay"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.4,
+        "y": 0,
+        "z": 0.95
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "espresso_machine_1",
+      "catalogId": "espresso_machine",
+      "position": {
+        "x": 6.1,
+        "y": 1.05,
+        "z": 3.55
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "coffee_machine",
+      "interactive": true,
+      "actions": [
+        "brew_coffee",
+        "steam_milk"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": -1.05,
+        "z": -0.7
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "cash_register_1",
+      "catalogId": "cash_register",
+      "position": {
+        "x": 7.2,
+        "y": 1.05,
+        "z": 3.65
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "cashier",
+      "interactive": true,
+      "actions": [
+        "checkout",
+        "take_order"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": -1.05,
+        "z": 0.95
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "pastry_case_1",
+      "catalogId": "pastry_case",
+      "position": {
+        "x": 8.45,
+        "y": 0,
+        "z": 3.7
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "cashier",
+      "interactive": true,
+      "actions": [
+        "browse_pastry",
+        "restock_pastry"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.85
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "kitchen_fridge_1",
+      "catalogId": "fridge",
+      "position": {
+        "x": 4.4,
+        "y": 0,
+        "z": 2.65
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "kitchen",
+      "interactive": true,
+      "actions": [
+        "restock_drinks",
+        "grab_drink"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.75
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "storage_shelf_1",
+      "catalogId": "bookshelf",
+      "position": {
+        "x": 2.9,
+        "y": 0,
+        "z": 2.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "storage",
+      "interactive": true,
+      "actions": [
+        "inspect_inventory"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.75
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "indoor_table_1",
+      "catalogId": "cafe_table",
+      "position": {
+        "x": 5.3,
+        "y": 0,
+        "z": 6.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "place_drink",
+        "chat"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.85
+      },
+      "occupiedBy": null,
+      "capacity": 2
+    },
+    {
+      "id": "indoor_chair_1",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 4.55,
+        "y": 0,
+        "z": 6.6
+      },
+      "rotation": 0,
+      "facingDir": "SE",
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee",
+        "read"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": -0.45,
+        "y": 0,
+        "z": -0.45
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "indoor_chair_2",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 6.05,
+        "y": 0,
+        "z": 6.6
+      },
+      "rotation": 180,
+      "facingDir": "NW",
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee",
+        "work_laptop"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0.45,
+        "y": 0,
+        "z": -0.45
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "indoor_table_2",
+      "catalogId": "cafe_table",
+      "position": {
+        "x": 8.4,
+        "y": 0,
+        "z": 6.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "place_drink",
+        "chat"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.85
+      },
+      "occupiedBy": null,
+      "capacity": 2
+    },
+    {
+      "id": "indoor_chair_3",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 8.4,
+        "y": 0,
+        "z": 5.85
+      },
+      "rotation": 90,
+      "facingDir": "SW",
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": -0.55,
+        "y": 0,
+        "z": -0.35
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "indoor_chair_4",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 8.4,
+        "y": 0,
+        "z": 7.35
+      },
+      "rotation": 270,
+      "facingDir": "NE",
+      "floor": 1,
+      "zone": "window_seat",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "drink_coffee"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": -0.55,
+        "y": 0,
+        "z": 0.15
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "cafe_trash_bin_1",
+      "catalogId": "trash_bin",
+      "position": {
+        "x": 2.7,
+        "y": 0,
+        "z": 4.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "restroom",
+      "interactive": true,
+      "actions": [
+        "dispose_trash",
+        "empty_bin"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.55,
+        "y": 0,
+        "z": 0
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "work_table_1",
+      "catalogId": "work_table",
+      "position": {
+        "x": 5.6,
+        "y": 3,
+        "z": 6.4
+      },
+      "rotation": 0,
+      "floor": 2,
+      "zone": "work_table",
+      "interactive": true,
+      "actions": [
+        "work_laptop",
+        "study"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.85
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "work_chair_1",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 5.6,
+        "y": 3,
+        "z": 5.65
+      },
+      "rotation": 90,
+      "facingDir": "SW",
+      "floor": 2,
+      "zone": "work_table",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "work_laptop"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.6
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "manager_desk_1",
+      "catalogId": "work_table",
+      "position": {
+        "x": 8.4,
+        "y": 3,
+        "z": 3.1
+      },
+      "rotation": 0,
+      "floor": 2,
+      "zone": "manager_desk",
+      "interactive": true,
+      "actions": [
+        "manage",
+        "work_laptop"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.85
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "manager_chair_1",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 8.4,
+        "y": 3,
+        "z": 3.85
+      },
+      "rotation": 270,
+      "facingDir": "NE",
+      "floor": 2,
+      "zone": "manager_desk",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "manage"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.65
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "lounge_sofa_1",
+      "catalogId": "sofa",
+      "position": {
+        "x": 6.4,
+        "y": 3,
+        "z": 3
+      },
+      "rotation": 0,
+      "floor": 2,
+      "zone": "work_table",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "relax",
+        "read"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.85
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "lounge_bookshelf_1",
+      "catalogId": "bookshelf",
+      "position": {
+        "x": 4.9,
+        "y": 3,
+        "z": 2.55
+      },
+      "rotation": 0,
+      "floor": 2,
+      "zone": "work_table",
+      "interactive": true,
+      "actions": [
+        "browse_books",
+        "read"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.75
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "studio_bed_1",
+      "catalogId": "bed",
+      "position": {
+        "x": 8.55,
+        "y": 3,
+        "z": 6.55
+      },
+      "rotation": 0,
+      "floor": 2,
+      "zone": "work_table",
+      "interactive": true,
+      "actions": [
+        "rest",
+        "sleep"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 1.05,
+        "y": 0,
+        "z": 0.25
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "planter_corner_1",
+      "catalogId": "planter_box",
+      "position": {
+        "x": 8.6,
+        "y": 0,
+        "z": 8.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.6,
+        "y": 0,
+        "z": 0.6
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "planter_patio_2",
+      "catalogId": "planter_box",
+      "position": {
+        "x": 2.5,
+        "y": 0,
+        "z": 8.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.6,
+        "y": 0,
+        "z": 0.6
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "planter_entry_3",
+      "catalogId": "planter_box",
+      "position": {
+        "x": 10.55,
+        "y": 0,
+        "z": 7.55
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "entrance",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.6,
+        "y": 0,
+        "z": 0
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "street_tree_main",
+      "catalogId": "street_tree",
+      "position": {
+        "x": 11.1,
+        "y": 0,
+        "z": 3.3
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "entrance",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": -0.8,
+        "y": 0,
+        "z": 0.8
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "street_tree_back",
+      "catalogId": "street_tree",
+      "position": {
+        "x": 1.1,
+        "y": 0,
+        "z": 5.5
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.8,
+        "y": 0,
+        "z": 0.8
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "street_lamp_corner",
+      "catalogId": "street_lamp",
+      "position": {
+        "x": 11.3,
+        "y": 0,
+        "z": 8.9
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "exit",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": -0.5,
+        "y": 0,
+        "z": 0
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "street_lamp_west",
+      "catalogId": "street_lamp",
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 9.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.5,
+        "y": 0,
+        "z": 0
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "menu_board_entry",
+      "catalogId": "menu_board",
+      "position": {
+        "x": 10.65,
+        "y": 0,
+        "z": 5.45
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "entrance",
+      "interactive": true,
+      "actions": [
+        "read_menu"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0.55,
+        "y": 0,
+        "z": 0.25
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "bollard_1",
+      "catalogId": "bollard",
+      "position": {
+        "x": 3.4,
+        "y": 0,
+        "z": 9.8
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.4
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "bollard_2",
+      "catalogId": "bollard",
+      "position": {
+        "x": 6.4,
+        "y": 0,
+        "z": 9.8
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "patio",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.4
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "bollard_3",
+      "catalogId": "bollard",
+      "position": {
+        "x": 9.8,
+        "y": 0,
+        "z": 9.8
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "exit",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": -0.4
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "bollard_4",
+      "catalogId": "bollard",
+      "position": {
+        "x": 11.75,
+        "y": 0,
+        "z": 7.6
+      },
+      "rotation": 0,
+      "floor": 1,
+      "zone": "exit",
+      "interactive": false,
+      "actions": [],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": -0.4,
+        "y": 0,
+        "z": 0
+      },
+      "occupiedBy": null,
+      "capacity": 0
+    },
+    {
+      "id": "thanwa_study_desk",
+      "catalogId": "work_table",
+      "position": {
+        "x": 6.2,
+        "y": 6,
+        "z": 4.2
+      },
+      "rotation": 0,
+      "floor": 3,
+      "zone": "thanwa_study",
+      "interactive": true,
+      "actions": [
+        "work_laptop",
+        "study"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.65
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "thanwa_study_chair",
+      "catalogId": "cafe_chair",
+      "position": {
+        "x": 6.2,
+        "y": 6,
+        "z": 4.95
+      },
+      "rotation": 270,
+      "floor": 3,
+      "zone": "thanwa_study",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "work_laptop"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.65
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "thanwa_study_bookshelf",
+      "catalogId": "bookshelf",
+      "position": {
+        "x": 5.35,
+        "y": 6,
+        "z": 2.6
+      },
+      "rotation": 0,
+      "floor": 3,
+      "zone": "thanwa_study",
+      "interactive": true,
+      "actions": [
+        "read"
+      ],
+      "seatHeight": null,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.65
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    },
+    {
+      "id": "thanwa_study_sofa",
+      "catalogId": "sofa",
+      "position": {
+        "x": 8.5,
+        "y": 6,
+        "z": 6.4
+      },
+      "rotation": 180,
+      "floor": 3,
+      "zone": "thanwa_study",
+      "interactive": true,
+      "actions": [
+        "sit",
+        "relax",
+        "read"
+      ],
+      "seatHeight": 0.45,
+      "approachOffset": {
+        "x": 0,
+        "y": 0,
+        "z": 0.65
+      },
+      "occupiedBy": null,
+      "capacity": 1
+    }
+  ],
+  "viewpoints": [
+    {
+      "x": 7.26,
+      "z": 7.42,
+      "yaw": 0.25
+    },
+    {
+      "x": 6.95,
+      "z": 7.16,
+      "yaw": 0
+    },
+    {
+      "x": 6.85,
+      "z": 7.12,
+      "yaw": 0.17
+    },
+    {
+      "x": 8.6,
+      "z": 7.2,
+      "yaw": 0.69
+    }
+  ]
+}

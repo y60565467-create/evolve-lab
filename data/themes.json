@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "defaultTheme": "modern",
+  "defaultTimeOfDay": "day",
+  "themes": {
+    "modern": {
+      "id": "modern",
+      "name": "Modern Minimal",
+      "nameTh": "โมเดิร์น มินิมอล",
+      "spritePrefix": "cafe/modern",
+      "treeSprite": "vegetation/tree_modern",
+      "interiorFloorTile": "terrain/floor_hardwood",
+      "kitchenFloorTile": "terrain/floor_kitchen_tile",
+      "patioTile": "terrain/patio_stone",
+      "roadTile": "terrain/road_asphalt",
+      "sidewalkTile": "terrain/sidewalk_stone",
+      "palette": {
+        "wallLight": "#f0eee8",
+        "wallShade": "#ccd4e0",
+        "trim": "#2e384a",
+        "accent": "#3672c2",
+        "emissive": "#ffc668",
+        "signGlow": "#fff4d2"
+      },
+      "wetAsphaltNeon": false,
+      "roofType": "terrace"
+    },
+    "cozy": {
+      "id": "cozy",
+      "name": "Cozy Warm",
+      "nameTh": "อบอุ่น โคซี่",
+      "spritePrefix": "cafe/cozy",
+      "treeSprite": "vegetation/tree_cozy",
+      "interiorFloorTile": "terrain/floor_hardwood",
+      "kitchenFloorTile": "terrain/floor_kitchen_tile",
+      "patioTile": "terrain/patio_stone",
+      "roadTile": "terrain/road_asphalt",
+      "sidewalkTile": "terrain/sidewalk_stone",
+      "palette": {
+        "wallLight": "#f4e0c0",
+        "wallShade": "#d4b490",
+        "trim": "#5c3a2e",
+        "accent": "#4a8058",
+        "emissive": "#ffbe5c",
+        "signGlow": "#ffe8b0"
+      },
+      "wetAsphaltNeon": false,
+      "roofType": "gable_terracotta"
+    },
+    "japanese": {
+      "id": "japanese",
+      "name": "Japanese Kissaten",
+      "nameTh": "ญี่ปุ่น มัทฉะคาเฟ่",
+      "spritePrefix": "cafe/japanese",
+      "treeSprite": "vegetation/tree_japanese",
+      "interiorFloorTile": "terrain/floor_hardwood",
+      "kitchenFloorTile": "terrain/floor_kitchen_tile",
+      "patioTile": "terrain/patio_stone",
+      "roadTile": "terrain/road_asphalt",
+      "sidewalkTile": "terrain/sidewalk_stone",
+      "palette": {
+        "wallLight": "#f2e4ce",
+        "wallShade": "#c6a88a",
+        "trim": "#442e2a",
+        "accent": "#98403a",
+        "emissive": "#ffba66",
+        "signGlow": "#ffe2b8"
+      },
+      "wetAsphaltNeon": false,
+      "roofType": "gable_kawara"
+    },
+    "cyberpunk": {
+      "id": "cyberpunk",
+      "name": "Cyberpunk Neon",
+      "nameTh": "ไซเบอร์พังก์ นีออน",
+      "spritePrefix": "cafe/cyberpunk",
+      "treeSprite": "vegetation/tree_cyberpunk",
+      "interiorFloorTile": "terrain/floor_cyber",
+      "kitchenFloorTile": "terrain/floor_cyber",
+      "patioTile": "terrain/floor_cyber",
+      "roadTile": "terrain/road_asphalt",
+      "sidewalkTile": "terrain/sidewalk_stone",
+      "palette": {
+        "wallLight": "#404c6a",
+        "wallShade": "#2c3652",
+        "trim": "#181c30",
+        "accent": "#00d6ec",
+        "emissive": "#36e8ff",
+        "signGlow": "#ff4cc6"
+      },
+      "wetAsphaltNeon": true,
+      "roofType": "industrial_neon"
+    }
+  },
+  "lightingPeriods": {
+    "morning": {
+      "id": "morning",
+      "name": "Morning",
+      "nameTh": "เช้า",
+      "hour": 8,
+      "skyTop": "#4a7cb8",
+      "skyBottom": "#ffd9a8",
+      "ambientTint": "rgba(255, 224, 178, 0.14)",
+      "multiplyColor": "#fff3e2",
+      "shadowVector": { "dx": 1.15, "dy": 0.42 },
+      "shadowAlpha": 0.24,
+      "emissive": {
+        "windowGlow": 0.18,
+        "warmPool": 0.10,
+        "neonPool": 0.22,
+        "signGlow": 0.25
+      }
+    },
+    "day": {
+      "id": "day",
+      "name": "Day",
+      "nameTh": "กลางวัน",
+      "hour": 13,
+      "skyTop": "#3568a8",
+      "skyBottom": "#8cc4e8",
+      "ambientTint": "rgba(255, 255, 255, 0.0)",
+      "multiplyColor": "#ffffff",
+      "shadowVector": { "dx": 0.65, "dy": 0.35 },
+      "shadowAlpha": 0.20,
+      "emissive": {
+        "windowGlow": 0.05,
+        "warmPool": 0.0,
+        "neonPool": 0.15,
+        "signGlow": 0.12
+      }
+    },
+    "evening": {
+      "id": "evening",
+      "name": "Evening",
+      "nameTh": "เย็น",
+      "hour": 18,
+      "skyTop": "#242c58",
+      "skyBottom": "#e67e58",
+      "ambientTint": "rgba(236, 118, 72, 0.22)",
+      "multiplyColor": "#f2b898",
+      "shadowVector": { "dx": -1.25, "dy": 0.48 },
+      "shadowAlpha": 0.30,
+      "emissive": {
+        "windowGlow": 0.65,
+        "warmPool": 0.62,
+        "neonPool": 0.72,
+        "signGlow": 0.78
+      }
+    },
+    "night": {
+      "id": "night",
+      "name": "Night",
+      "nameTh": "กลางคืน",
+      "hour": 22,
+      "skyTop": "#0d1226",
+      "skyBottom": "#1e2a4a",
+      "ambientTint": "rgba(18, 28, 64, 0.48)",
+      "multiplyColor": "#687cb2",
+      "shadowVector": { "dx": 0.35, "dy": 0.25 },
+      "shadowAlpha": 0.36,
+      "emissive": {
+        "windowGlow": 0.95,
+        "warmPool": 0.92,
+        "neonPool": 0.96,
+        "signGlow": 1.0
+      }
+    }
+  }
+}
